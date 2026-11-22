@@ -126,6 +126,7 @@ A few implementations and tools that already support RFC 10023:
 * **[Hivex](https://hivex.si/tools/domain-for-sale/example.nl)** - The free "Is this domain for sale?" checker on Hivex now reads _for-sale TXT records as defined in RFC 10023.
 * **[AdminToolkit](https://admintoolkit.io/dns-lookup/)** - DNS Lookup feature has a RFC 10023 _for-sale check and generator option.
 * **[DomainNams](https://domainnams.com/?q=example.nl)** - Tool and [how-to](https://domainnams.com/domain-for-sale-dns-record/).
+* **[DomainHack](https://github.com/PabloAlaniz/find-amazing-domains/commit/ee0cab56cb989fff75636cb28e5b80a5c40b63a7)** - Find domain hacks hiding in real words, and check them live against the registries.
 
 * **[ZoekDomeinen.nl](https://zoekdomeinen.nl/)** - In Dutch and .nl domeins only.
 * **[HostingDetails](https://expert.hostingdetails.eu/for-sale.php)** - Expert Tools.
