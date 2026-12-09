@@ -90,6 +90,7 @@ An incomplete list:
 - https://isthatdomainforsale.com/guides/what-is-rfc10023/
 - https://siekman.io/blog/rfc-10023-domeinnaam-te-koop-via-dns/en
 - https://dnslister.com/blog/for-sale-dns-record-rfc-10023/
+- https://circleid.com/posts/a-free-for-sale-sign-in-dns-what-rfc-10023-means-for-domain-investors
 
 ## 🗂️ Other resources
 - https://icannwiki.org/RFC_10023
