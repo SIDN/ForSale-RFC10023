@@ -130,6 +130,7 @@ A few implementations and tools that already support RFC 10023:
 * **[AdminToolkit](https://admintoolkit.io/dns-lookup/)** - DNS Lookup feature has a RFC 10023 _for-sale check and generator option.
 * **[DomainNams](https://domainnams.com/?q=example.nl)** - Tool and [how-to](https://domainnams.com/domain-for-sale-dns-record/).
 * **[DomainHack](https://github.com/PabloAlaniz/find-amazing-domains/commit/ee0cab56cb989fff75636cb28e5b80a5c40b63a7)** - Find domain hacks hiding in real words, and check them live against the registries.
+* **[domains.fun](https://domains.fun/domain-for-sale-dns)** - Browser-based TXT generator for the version tag alone or with an HTTPS `furi` value. Checks the 255-octet limit.
 
 * **[ZoekDomeinen.nl](https://zoekdomeinen.nl/)** - In Dutch and .nl domeins only.
 * **[HostingDetails](https://expert.hostingdetails.eu/for-sale.php)** - Expert Tools.
